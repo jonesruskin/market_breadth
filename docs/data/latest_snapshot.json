@@ -1,975 +1,995 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-08",
   "summary": {
-    "date": "2026-12-04",
-    "total_symbols": 2963,
-    "advances": 1268,
-    "declines": 1651,
-    "unchanged": 44,
-    "ad_ratio": 0.768,
-    "pct_above_50dma": 0.04,
+    "date": "2026-12-08",
+    "total_symbols": 2970,
+    "advances": 1579,
+    "declines": 1352,
+    "unchanged": 35,
+    "ad_ratio": 1.168,
+    "pct_above_50dma": 0.03,
     "pct_above_150dma": 0.04,
     "pct_above_200dma": 0.04,
-    "new_highs_count": 126,
-    "new_lows_count": 94,
-    "up_4pct_count": 118,
-    "down_4pct_count": 92,
-    "net_4pct": 26,
-    "up_25pct_month_count": 128,
-    "down_25pct_month_count": 21,
-    "up_down_volume_ratio": 2.549
+    "new_highs_count": 170,
+    "new_lows_count": 101,
+    "up_4pct_count": 331,
+    "down_4pct_count": 133,
+    "net_4pct": 198,
+    "up_25pct_month_count": 120,
+    "down_25pct_month_count": 22,
+    "up_down_volume_ratio": 1.336
   },
   "top_gainers": [
     {
-      "symbol": "SAKSOFT",
-      "close": 141.27,
-      "pct_chg": 19.99
+      "symbol": "SGLRES",
+      "close": 2.79,
+      "pct_chg": 35.44
+    },
+    {
+      "symbol": "ENNATURE",
+      "close": 245.41,
+      "pct_chg": 28.46
+    },
+    {
+      "symbol": "SUDARSHAN",
+      "close": 32.3,
+      "pct_chg": 23.38
+    },
+    {
+      "symbol": "AURIONPRO",
+      "close": 680.15,
+      "pct_chg": 22.58
+    },
+    {
+      "symbol": "MKPL",
+      "close": 4.53,
+      "pct_chg": 21.77
     },
     {
       "symbol": "TRU",
-      "close": 5.49,
-      "pct_chg": 19.87
+      "close": 6.63,
+      "pct_chg": 20.77
     },
     {
-      "symbol": "ORCHASP",
-      "close": 1.34,
-      "pct_chg": 19.64
+      "symbol": "UMAEXPORTS",
+      "close": 25.37,
+      "pct_chg": 20.18
     },
     {
-      "symbol": "OLAELEC",
-      "close": 34.11,
-      "pct_chg": 18.27
+      "symbol": "GOLDTECH",
+      "close": 47.41,
+      "pct_chg": 19.21
     },
     {
-      "symbol": "BONLON-RE",
-      "close": 0.79,
-      "pct_chg": 16.18
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "close": 169.31,
-      "pct_chg": 14.41
-    },
-    {
-      "symbol": "SYNCOMF",
-      "close": 29.95,
-      "pct_chg": 11.88
+      "symbol": "SHUKRAMED",
+      "close": 101.56,
+      "pct_chg": 18.85
     },
     {
       "symbol": "CARRARO",
-      "close": 572.9,
-      "pct_chg": 10.3
+      "close": 678.4,
+      "pct_chg": 18.42
     },
     {
-      "symbol": "SOMATEX",
-      "close": 77.8,
-      "pct_chg": 10.0
+      "symbol": "BBOX",
+      "close": 1073.8,
+      "pct_chg": 18.01
     },
     {
-      "symbol": "EMUDHRA",
-      "close": 442.65,
-      "pct_chg": 9.99
+      "symbol": "MLKFOOD",
+      "close": 126.74,
+      "pct_chg": 17.93
     },
     {
-      "symbol": "GOYALALUM",
-      "close": 8.98,
-      "pct_chg": 9.91
+      "symbol": "DOLLEX",
+      "close": 48.53,
+      "pct_chg": 17.71
+    },
+    {
+      "symbol": "RRECL",
+      "close": 125.09,
+      "pct_chg": 17.42
+    },
+    {
+      "symbol": "APCOTEXIND",
+      "close": 568.8,
+      "pct_chg": 16.93
+    },
+    {
+      "symbol": "TEMBO",
+      "close": 56.29,
+      "pct_chg": 16.06
+    },
+    {
+      "symbol": "CHEMPLASTS",
+      "close": 316.55,
+      "pct_chg": 16.04
     },
     {
       "symbol": "RAMANEWS",
-      "close": 25.87,
-      "pct_chg": 9.9
+      "close": 29.96,
+      "pct_chg": 15.81
     },
     {
-      "symbol": "MOL",
-      "close": 55.62,
-      "pct_chg": 9.88
+      "symbol": "MANCREDIT",
+      "close": 304.7,
+      "pct_chg": 14.51
     },
     {
-      "symbol": "COFFEEDAY",
-      "close": 30.21,
-      "pct_chg": 9.18
+      "symbol": "QUICKHEAL",
+      "close": 193.81,
+      "pct_chg": 14.47
     },
     {
-      "symbol": "TRIVENI",
-      "close": 265.84,
-      "pct_chg": 8.98
+      "symbol": "SAMBHAAV",
+      "close": 5.66,
+      "pct_chg": 14.34
     },
     {
-      "symbol": "VAISHALI",
-      "close": 7.3,
-      "pct_chg": 8.96
+      "symbol": "HSCL",
+      "close": 614.1,
+      "pct_chg": 13.82
     },
     {
-      "symbol": "KSHINTL",
-      "close": 1107.9,
-      "pct_chg": 8.62
+      "symbol": "NDL",
+      "close": 2.4,
+      "pct_chg": 13.74
     },
     {
-      "symbol": "STUDDS",
-      "close": 461.5,
-      "pct_chg": 8.33
+      "symbol": "SHIVAMILLS",
+      "close": 74.65,
+      "pct_chg": 13.28
     },
     {
-      "symbol": "WPIL",
-      "close": 369.5,
-      "pct_chg": 8.25
-    },
-    {
-      "symbol": "EPACKPEB",
-      "close": 213.27,
-      "pct_chg": 8.16
-    },
-    {
-      "symbol": "INDIGOPNTS",
-      "close": 1123.6,
-      "pct_chg": 7.99
-    },
-    {
-      "symbol": "TATACHEM",
-      "close": 709.1,
-      "pct_chg": 7.99
-    },
-    {
-      "symbol": "PRECWIRE",
-      "close": 416.75,
-      "pct_chg": 7.94
-    },
-    {
-      "symbol": "ARTNIRMAN",
-      "close": 39.99,
-      "pct_chg": 7.73
-    },
-    {
-      "symbol": "PCJEWELLER",
-      "close": 15.16,
-      "pct_chg": 7.52
+      "symbol": "GULFPETRO",
+      "close": 67.01,
+      "pct_chg": 12.89
     }
   ],
   "top_losers": [
     {
-      "symbol": "MUKESHB",
-      "close": 119.7,
-      "pct_chg": -10.0
-    },
-    {
-      "symbol": "ONIDA",
-      "close": 21.28,
-      "pct_chg": -9.98
-    },
-    {
-      "symbol": "HALEOSLABS",
-      "close": 2190.8,
-      "pct_chg": -9.19
-    },
-    {
-      "symbol": "MANAKCOAT",
-      "close": 157.14,
-      "pct_chg": -7.75
-    },
-    {
-      "symbol": "KANCOTEA",
-      "close": 57.25,
-      "pct_chg": -7.63
-    },
-    {
-      "symbol": "HIMATSEIDE",
-      "close": 59.95,
-      "pct_chg": -7.04
-    },
-    {
-      "symbol": "POLYSPIN",
-      "close": 30.69,
-      "pct_chg": -6.94
-    },
-    {
-      "symbol": "EMKAY",
-      "close": 236.6,
-      "pct_chg": -6.81
+      "symbol": "BONLON-RE",
+      "close": 0.59,
+      "pct_chg": -25.32
     },
     {
       "symbol": "INTENTECH",
-      "close": 50.01,
-      "pct_chg": -6.78
+      "close": 43.17,
+      "pct_chg": -13.68
     },
     {
-      "symbol": "TPLPLASTEH",
-      "close": 81.81,
-      "pct_chg": -6.61
+      "symbol": "TECILCHEM",
+      "close": 7.19,
+      "pct_chg": -13.27
     },
     {
-      "symbol": "KAYNES",
-      "close": 2747.0,
-      "pct_chg": -6.56
+      "symbol": "KITEX",
+      "close": 164.21,
+      "pct_chg": -11.29
     },
     {
-      "symbol": "PRITI",
-      "close": 27.1,
-      "pct_chg": -6.55
+      "symbol": "OCCLLTD",
+      "close": 129.81,
+      "pct_chg": -10.78
     },
     {
-      "symbol": "PANCHMAHQ",
-      "close": 250.95,
-      "pct_chg": -6.26
+      "symbol": "GKSL",
+      "close": 129.52,
+      "pct_chg": -10.18
     },
     {
-      "symbol": "VAIBHAVGBL",
-      "close": 149.97,
-      "pct_chg": -5.87
+      "symbol": "PTCIL",
+      "close": 24815.0,
+      "pct_chg": -10.17
     },
     {
-      "symbol": "MINALIND",
-      "close": 3.09,
-      "pct_chg": -5.79
+      "symbol": "SHILGRAVQ",
+      "close": 126.73,
+      "pct_chg": -10.12
     },
     {
-      "symbol": "CUB",
-      "close": 212.5,
-      "pct_chg": -5.72
+      "symbol": "PASHUPATI",
+      "close": 25.46,
+      "pct_chg": -9.68
     },
     {
-      "symbol": "ENNATURE",
-      "close": 191.04,
-      "pct_chg": -5.69
+      "symbol": "AQYLON",
+      "close": 12.35,
+      "pct_chg": -9.66
     },
     {
-      "symbol": "RADAAN",
-      "close": 2.41,
-      "pct_chg": -5.49
+      "symbol": "NDLVENTURE",
+      "close": 120.96,
+      "pct_chg": -9.51
     },
     {
-      "symbol": "EXICOM",
-      "close": 133.6,
-      "pct_chg": -5.09
+      "symbol": "RUSHIL",
+      "close": 19.92,
+      "pct_chg": -9.45
     },
     {
-      "symbol": "CYIENTDLM",
-      "close": 834.55,
-      "pct_chg": -5.08
+      "symbol": "KSHITIJPOL",
+      "close": 3.61,
+      "pct_chg": -9.3
     },
     {
-      "symbol": "MASKINVEST",
-      "close": 133.71,
-      "pct_chg": -5.02
+      "symbol": "TAKE",
+      "close": 12.81,
+      "pct_chg": -9.15
     },
     {
-      "symbol": "SAPPL",
-      "close": 322.5,
-      "pct_chg": -5.01
+      "symbol": "SRIKPRIND",
+      "close": 23.6,
+      "pct_chg": -9.06
     },
     {
-      "symbol": "SAYAJIIND",
-      "close": 98.69,
-      "pct_chg": -5.01
+      "symbol": "NIRAJISPAT",
+      "close": 240.15,
+      "pct_chg": -9.03
     },
     {
-      "symbol": "SCANSTL",
-      "close": 41.05,
-      "pct_chg": -5.0
+      "symbol": "TTL",
+      "close": 6.67,
+      "pct_chg": -8.63
     },
     {
-      "symbol": "AFFORDABLE",
-      "close": 221.23,
-      "pct_chg": -5.0
+      "symbol": "BILVYAPAR",
+      "close": 4.05,
+      "pct_chg": -8.37
+    },
+    {
+      "symbol": "PRADPME",
+      "close": 576.0,
+      "pct_chg": -8.24
+    },
+    {
+      "symbol": "LOKESHMACH",
+      "close": 346.85,
+      "pct_chg": -8.08
+    },
+    {
+      "symbol": "SEPC",
+      "close": 4.23,
+      "pct_chg": -8.04
+    },
+    {
+      "symbol": "CRESTO",
+      "close": 19.09,
+      "pct_chg": -8.0
+    },
+    {
+      "symbol": "JKSHAH",
+      "close": 174.48,
+      "pct_chg": -7.97
+    },
+    {
+      "symbol": "OLAELEC",
+      "close": 31.4,
+      "pct_chg": -7.94
+    },
+    {
+      "symbol": "BUILDPRO",
+      "close": 149.18,
+      "pct_chg": -7.92
     }
   ],
   "new_highs": [
     {
-      "symbol": "AARTIPHARM",
-      "close": 1119.5,
-      "pct_chg": 4.56
-    },
-    {
-      "symbol": "ADROITINFO",
-      "close": 17.66,
-      "pct_chg": 4.99
-    },
-    {
-      "symbol": "AKUMS",
-      "close": 850.9,
-      "pct_chg": 3.98
-    },
-    {
-      "symbol": "ANTHEM",
-      "close": 1042.4,
-      "pct_chg": 2.09
-    },
-    {
-      "symbol": "ANURAS",
-      "close": 1386.5,
-      "pct_chg": 0.83
-    },
-    {
-      "symbol": "AONELIQUID",
-      "close": 1089.4,
-      "pct_chg": 0.05
-    },
-    {
-      "symbol": "AONETOTAL",
-      "close": 12.26,
-      "pct_chg": 0.33
-    },
-    {
-      "symbol": "ARFIN",
-      "close": 113.82,
-      "pct_chg": 4.39
-    },
-    {
-      "symbol": "AUROPHARMA",
-      "close": 1901.6,
-      "pct_chg": 1.24
-    },
-    {
-      "symbol": "AVTNPL",
-      "close": 106.6,
-      "pct_chg": 1.25
-    },
-    {
-      "symbol": "BAFNAPH",
-      "close": 673.4,
-      "pct_chg": 2.0
-    },
-    {
-      "symbol": "BBNPNBETF",
-      "close": 64.57,
-      "pct_chg": 1.03
-    },
-    {
-      "symbol": "BOSCHLTD",
-      "close": 53995.0,
-      "pct_chg": 1.09
-    },
-    {
-      "symbol": "BSE500IETF",
-      "close": 40.88,
-      "pct_chg": 0.39
-    },
-    {
-      "symbol": "CASHIETF",
-      "close": 1092.3,
-      "pct_chg": 0.05
-    },
-    {
-      "symbol": "CYIENT",
-      "close": 1332.1,
-      "pct_chg": 0.89
-    },
-    {
-      "symbol": "DALMIASUG",
-      "close": 524.15,
-      "pct_chg": 3.47
-    },
-    {
-      "symbol": "DBOL",
-      "close": 160.48,
-      "pct_chg": 2.25
-    },
-    {
-      "symbol": "DIVISLAB",
-      "close": 12841.0,
-      "pct_chg": 1.26
-    },
-    {
-      "symbol": "EIMCOELECO",
-      "close": 2877.8,
-      "pct_chg": 3.6
-    },
-    {
-      "symbol": "ELIQUID",
-      "close": 1060.77,
-      "pct_chg": 0.05
-    },
-    {
-      "symbol": "FINEORG",
-      "close": 6109.0,
-      "pct_chg": 2.0
-    },
-    {
-      "symbol": "FLUOROCHEM",
-      "close": 5180.3,
-      "pct_chg": 3.98
-    },
-    {
-      "symbol": "GAIL",
-      "close": 192.28,
-      "pct_chg": 1.22
-    },
-    {
-      "symbol": "GCSL",
-      "close": 871.4,
-      "pct_chg": 0.33
-    },
-    {
-      "symbol": "GLENMARK",
-      "close": 3015.6,
-      "pct_chg": 2.85
-    },
-    {
-      "symbol": "GROWWLIQID",
-      "close": 111.98,
-      "pct_chg": 0.04
-    },
-    {
-      "symbol": "HDFCLIQUID",
-      "close": 1090.64,
-      "pct_chg": 0.05
-    },
-    {
-      "symbol": "HDFCPVTBAN",
-      "close": 32.62,
-      "pct_chg": 2.35
-    },
-    {
-      "symbol": "HEALTHY",
-      "close": 18.85,
-      "pct_chg": 0.69
-    },
-    {
-      "symbol": "HILINFRA",
-      "close": 88.31,
-      "pct_chg": 0.42
-    },
-    {
-      "symbol": "HONASA",
-      "close": 554.7,
-      "pct_chg": 1.22
-    },
-    {
-      "symbol": "ICICIBANK",
-      "close": 1663.0,
-      "pct_chg": 1.22
-    },
-    {
-      "symbol": "ICIL",
-      "close": 681.5,
-      "pct_chg": 0.4
-    },
-    {
-      "symbol": "IGIL",
-      "close": 500.15,
-      "pct_chg": 0.0
-    },
-    {
-      "symbol": "INOXINDIA",
-      "close": 2310.2,
-      "pct_chg": 3.11
-    },
-    {
-      "symbol": "ISFT",
-      "close": 122.33,
-      "pct_chg": 1.1
-    },
-    {
-      "symbol": "KAPSTON",
-      "close": 632.85,
-      "pct_chg": 5.03
-    },
-    {
-      "symbol": "KMSUGAR",
-      "close": 35.88,
-      "pct_chg": 4.45
-    },
-    {
-      "symbol": "KOPRAN",
-      "close": 301.35,
-      "pct_chg": 3.61
-    },
-    {
-      "symbol": "LAURUSLABS",
-      "close": 2592.0,
-      "pct_chg": 1.53
-    },
-    {
-      "symbol": "LIQGRWBEES",
-      "close": 1067.71,
-      "pct_chg": 0.05
-    },
-    {
-      "symbol": "LIQUID1",
-      "close": 1135.52,
-      "pct_chg": 0.05
-    },
-    {
-      "symbol": "LIQUIDADD",
-      "close": 1158.05,
-      "pct_chg": 0.04
-    },
-    {
-      "symbol": "LIQUIDBEES",
-      "close": 1000.0,
-      "pct_chg": 0.0
-    },
-    {
-      "symbol": "LIQUIDBETF",
-      "close": 1111.29,
-      "pct_chg": 0.04
-    },
-    {
-      "symbol": "LIQUIDCASE",
-      "close": 117.28,
-      "pct_chg": 0.06
-    },
-    {
-      "symbol": "LIQUIDETF",
-      "close": 1000.0,
-      "pct_chg": 0.0
-    },
-    {
-      "symbol": "LIQUIDPLUS",
-      "close": 1116.28,
-      "pct_chg": 0.05
-    },
-    {
-      "symbol": "LIQUIDSHRI",
-      "close": 1133.96,
-      "pct_chg": 0.04
-    },
-    {
-      "symbol": "MAGADSUGAR",
-      "close": 627.15,
-      "pct_chg": 4.62
-    },
-    {
-      "symbol": "MAHABANK",
-      "close": 99.99,
+      "symbol": "360ONE",
+      "close": 1249.0,
       "pct_chg": 2.38
     },
     {
-      "symbol": "MANAKSTEEL",
-      "close": 139.54,
-      "pct_chg": 0.02
+      "symbol": "AARTIDRUGS",
+      "close": 541.8,
+      "pct_chg": 9.54
     },
     {
-      "symbol": "MANKIND",
-      "close": 2750.0,
-      "pct_chg": 0.55
+      "symbol": "ACE",
+      "close": 1332.3,
+      "pct_chg": 0.88
     },
     {
-      "symbol": "MANOMAY",
-      "close": 287.05,
-      "pct_chg": 1.34
+      "symbol": "ACUTAAS",
+      "close": 4295.2,
+      "pct_chg": 2.76
     },
     {
-      "symbol": "MGEL",
-      "close": 19.15,
-      "pct_chg": 3.18
+      "symbol": "ADROITINFO",
+      "close": 19.46,
+      "pct_chg": 10.19
     },
     {
-      "symbol": "MIDSMALL",
-      "close": 52.75,
-      "pct_chg": 0.09
+      "symbol": "AETHER",
+      "close": 1974.7,
+      "pct_chg": 5.5
     },
     {
-      "symbol": "MOCAPITAL",
-      "close": 61.23,
-      "pct_chg": 0.77
+      "symbol": "AKUMS",
+      "close": 896.7,
+      "pct_chg": 5.38
     },
     {
-      "symbol": "MOHEALTH",
-      "close": 56.49,
-      "pct_chg": 0.16
+      "symbol": "ANURAS",
+      "close": 1413.6,
+      "pct_chg": 1.95
     },
     {
-      "symbol": "MON50EQUAL",
-      "close": 34.78,
-      "pct_chg": 1.19
+      "symbol": "AONELIQUID",
+      "close": 1089.74,
+      "pct_chg": 0.03
     },
     {
-      "symbol": "MULTICAP",
-      "close": 17.1,
-      "pct_chg": 0.29
+      "symbol": "AONETOTAL",
+      "close": 12.38,
+      "pct_chg": 0.98
     },
     {
-      "symbol": "NECCLTD",
-      "close": 28.52,
-      "pct_chg": 0.53
+      "symbol": "ARFIN",
+      "close": 115.64,
+      "pct_chg": 1.6
     },
     {
-      "symbol": "NINSYS",
-      "close": 1199.4,
-      "pct_chg": 4.85
+      "symbol": "ARIES",
+      "close": 569.95,
+      "pct_chg": 4.88
     },
     {
-      "symbol": "NPBET",
-      "close": 331.65,
-      "pct_chg": 1.8
+      "symbol": "ASAHIINDIA",
+      "close": 1239.7,
+      "pct_chg": 6.43
     },
     {
-      "symbol": "PANACHE",
-      "close": 922.15,
-      "pct_chg": 2.0
+      "symbol": "ATHERENERG",
+      "close": 2032.9,
+      "pct_chg": 4.41
     },
     {
-      "symbol": "PARAGMILK",
-      "close": 357.3,
-      "pct_chg": 5.57
+      "symbol": "BBNPNBETF",
+      "close": 64.9,
+      "pct_chg": 0.51
     },
     {
-      "symbol": "PARAS",
-      "close": 1533.5,
-      "pct_chg": 7.1
+      "symbol": "BEML",
+      "close": 2467.5,
+      "pct_chg": 4.75
     },
     {
-      "symbol": "PETRONET",
-      "close": 345.0,
-      "pct_chg": 3.37
+      "symbol": "BOSCHLTD",
+      "close": 56475.0,
+      "pct_chg": 4.59
     },
     {
-      "symbol": "PHARMABEES",
-      "close": 30.79,
-      "pct_chg": 0.36
+      "symbol": "BSE500IETF",
+      "close": 41.19,
+      "pct_chg": 0.76
     },
     {
-      "symbol": "PTCIL",
-      "close": 27625.0,
-      "pct_chg": 0.8
+      "symbol": "CARRARO",
+      "close": 678.4,
+      "pct_chg": 18.42
     },
     {
-      "symbol": "PVTBANIETF",
-      "close": 32.38,
-      "pct_chg": 2.05
+      "symbol": "CASHIETF",
+      "close": 1092.62,
+      "pct_chg": 0.03
     },
     {
-      "symbol": "PVTBANKADD",
-      "close": 32.97,
-      "pct_chg": 3.39
+      "symbol": "COFORGE",
+      "close": 2268.5,
+      "pct_chg": 6.9
     },
     {
-      "symbol": "RATNAVEER",
-      "close": 480.05,
-      "pct_chg": 5.88
+      "symbol": "COHANCE",
+      "close": 557.75,
+      "pct_chg": 8.17
     },
     {
-      "symbol": "RPEL",
-      "close": 2058.8,
-      "pct_chg": 3.14
+      "symbol": "CPPLUS",
+      "close": 4524.6,
+      "pct_chg": 7.88
     },
     {
-      "symbol": "RUBICON",
-      "close": 1980.2,
-      "pct_chg": 2.85
+      "symbol": "CRAFTSMAN",
+      "close": 12559.0,
+      "pct_chg": 3.25
     },
     {
-      "symbol": "SAMBHV",
-      "close": 178.64,
-      "pct_chg": 1.91
+      "symbol": "CYIENT",
+      "close": 1421.2,
+      "pct_chg": 6.69
     },
     {
-      "symbol": "SANSERA",
-      "close": 5100.1,
-      "pct_chg": 0.43
+      "symbol": "DALMIASUG",
+      "close": 543.65,
+      "pct_chg": 3.72
     },
     {
-      "symbol": "SBCL",
-      "close": 1181.2,
-      "pct_chg": 5.2
+      "symbol": "DBOL",
+      "close": 161.49,
+      "pct_chg": 0.63
     },
     {
-      "symbol": "SBILIQETF",
-      "close": 1068.28,
-      "pct_chg": 0.04
+      "symbol": "DRREDDY",
+      "close": 1446.8,
+      "pct_chg": 4.57
     },
     {
-      "symbol": "SHALPAINTS",
-      "close": 119.15,
-      "pct_chg": 1.25
+      "symbol": "ECAPINSURE",
+      "close": 25.14,
+      "pct_chg": 1.58
     },
     {
-      "symbol": "SHARDAMOTR",
-      "close": 1111.6,
-      "pct_chg": 0.73
+      "symbol": "ELIQUID",
+      "close": 1061.09,
+      "pct_chg": 0.03
     },
     {
-      "symbol": "SHREEJISPG",
-      "close": 929.7,
-      "pct_chg": 0.35
+      "symbol": "EQUAL50ADD",
+      "close": 358.43,
+      "pct_chg": 0.98
     },
     {
-      "symbol": "STEL",
-      "close": 677.3,
-      "pct_chg": 0.84
+      "symbol": "ETERNAL",
+      "close": 379.4,
+      "pct_chg": 2.14
     },
     {
-      "symbol": "STYLEBAAZA",
-      "close": 555.35,
-      "pct_chg": 0.72
+      "symbol": "FILATEX",
+      "close": 115.22,
+      "pct_chg": 2.69
     },
     {
-      "symbol": "SYNCOMF",
-      "close": 29.95,
-      "pct_chg": 11.88
+      "symbol": "FINEORG",
+      "close": 6472.5,
+      "pct_chg": 5.95
     },
     {
-      "symbol": "URBANCO",
-      "close": 197.42,
-      "pct_chg": 0.78
+      "symbol": "FLUOROCHEM",
+      "close": 5411.1,
+      "pct_chg": 4.46
     },
     {
-      "symbol": "UTTAMSUGAR",
-      "close": 405.1,
-      "pct_chg": 3.86
+      "symbol": "GAIL",
+      "close": 201.0,
+      "pct_chg": 4.54
     },
     {
-      "symbol": "VIJAYA",
-      "close": 1632.5,
-      "pct_chg": 2.13
+      "symbol": "GCSL",
+      "close": 886.75,
+      "pct_chg": 1.76
     },
     {
-      "symbol": "WOCKPHARMA",
-      "close": 2403.3,
-      "pct_chg": 0.92
+      "symbol": "GFLLIMITED",
+      "close": 69.37,
+      "pct_chg": 8.88
     },
     {
-      "symbol": "EASTSILK",
-      "close": 105.28,
-      "pct_chg": 5.0
+      "symbol": "GLOBAL",
+      "close": 153.88,
+      "pct_chg": 10.24
     },
     {
-      "symbol": "QUINTEGRA",
-      "close": 4.93,
-      "pct_chg": 1.86
+      "symbol": "GROWWLIQID",
+      "close": 112.01,
+      "pct_chg": 0.03
     },
     {
-      "symbol": "GROWW",
-      "close": 241.09,
-      "pct_chg": 5.02
+      "symbol": "GROWWN200",
+      "close": 11.97,
+      "pct_chg": 1.61
     },
     {
-      "symbol": "SUDEEPPHRM",
-      "close": 1479.0,
-      "pct_chg": 2.62
+      "symbol": "HAL",
+      "close": 5505.0,
+      "pct_chg": 0.97
     },
     {
-      "symbol": "GROWWCAPM",
-      "close": 12.91,
-      "pct_chg": 1.18
-    },
-    {
-      "symbol": "MEESHO",
-      "close": 268.7,
-      "pct_chg": 1.47
-    },
-    {
-      "symbol": "KRISHNADEF",
-      "close": 1525.4,
-      "pct_chg": 6.51
-    },
-    {
-      "symbol": "HALDER",
-      "close": 360.0,
-      "pct_chg": 0.7
-    },
-    {
-      "symbol": "ARIS",
-      "close": 202.25,
+      "symbol": "HDFCBSE500",
+      "close": 38.94,
       "pct_chg": 0.91
     },
     {
-      "symbol": "ABSL10BANK",
-      "close": 194.74,
-      "pct_chg": 1.45
+      "symbol": "HDFCLIQUID",
+      "close": 1090.96,
+      "pct_chg": 0.03
     },
     {
-      "symbol": "BANK10ADD",
-      "close": 19.48,
-      "pct_chg": 1.46
+      "symbol": "HDFCNIF100",
+      "close": 27.7,
+      "pct_chg": 0.8
+    },
+    {
+      "symbol": "HDFCQUAL",
+      "close": 62.37,
+      "pct_chg": 1.55
+    },
+    {
+      "symbol": "HEALTHIETF",
+      "close": 189.74,
+      "pct_chg": 1.31
+    },
+    {
+      "symbol": "HEALTHY",
+      "close": 18.98,
+      "pct_chg": 0.69
+    },
+    {
+      "symbol": "ICICIBANK",
+      "close": 1666.5,
+      "pct_chg": 0.21
+    },
+    {
+      "symbol": "INDGN",
+      "close": 700.3,
+      "pct_chg": 2.71
+    },
+    {
+      "symbol": "INOXINDIA",
+      "close": 2345.4,
+      "pct_chg": 1.52
+    },
+    {
+      "symbol": "ISFT",
+      "close": 125.0,
+      "pct_chg": 2.18
+    },
+    {
+      "symbol": "JMA",
+      "close": 113.35,
+      "pct_chg": 7.38
+    },
+    {
+      "symbol": "JYOTICNC",
+      "close": 1183.5,
+      "pct_chg": 5.74
+    },
+    {
+      "symbol": "KAPSTON",
+      "close": 670.8,
+      "pct_chg": 6.0
+    },
+    {
+      "symbol": "KPRMILL",
+      "close": 1235.0,
+      "pct_chg": 1.98
+    },
+    {
+      "symbol": "LAURUSLABS",
+      "close": 2750.0,
+      "pct_chg": 6.1
+    },
+    {
+      "symbol": "LIQGRWBEES",
+      "close": 1068.05,
+      "pct_chg": 0.03
+    },
+    {
+      "symbol": "LIQUID1",
+      "close": 1135.87,
+      "pct_chg": 0.03
+    },
+    {
+      "symbol": "LIQUIDADD",
+      "close": 1158.41,
+      "pct_chg": 0.03
+    },
+    {
+      "symbol": "LIQUIDBETF",
+      "close": 1111.64,
+      "pct_chg": 0.03
+    },
+    {
+      "symbol": "LIQUIDCASE",
+      "close": 117.31,
+      "pct_chg": 0.03
+    },
+    {
+      "symbol": "LIQUIDPLUS",
+      "close": 1116.6,
+      "pct_chg": 0.03
+    },
+    {
+      "symbol": "LIQUIDSHRI",
+      "close": 1134.33,
+      "pct_chg": 0.03
+    },
+    {
+      "symbol": "MACPOWER",
+      "close": 2597.6,
+      "pct_chg": 3.85
+    },
+    {
+      "symbol": "MAHABANK",
+      "close": 100.12,
+      "pct_chg": 0.13
+    },
+    {
+      "symbol": "MANAKSTEEL",
+      "close": 152.51,
+      "pct_chg": 9.29
+    },
+    {
+      "symbol": "MANCREDIT",
+      "close": 304.7,
+      "pct_chg": 14.51
+    },
+    {
+      "symbol": "MANKIND",
+      "close": 2773.8,
+      "pct_chg": 0.87
+    },
+    {
+      "symbol": "MARICO",
+      "close": 943.0,
+      "pct_chg": 1.43
+    },
+    {
+      "symbol": "MAXESTATES",
+      "close": 622.9,
+      "pct_chg": 2.91
+    },
+    {
+      "symbol": "MGEL",
+      "close": 19.37,
+      "pct_chg": 1.15
+    },
+    {
+      "symbol": "MIDSMALL",
+      "close": 53.39,
+      "pct_chg": 1.21
+    },
+    {
+      "symbol": "MOHEALTH",
+      "close": 56.72,
+      "pct_chg": 0.41
+    },
+    {
+      "symbol": "MON50EQUAL",
+      "close": 34.85,
+      "pct_chg": 0.2
+    },
+    {
+      "symbol": "MONIFTY100",
+      "close": 27.02,
+      "pct_chg": 0.82
+    },
+    {
+      "symbol": "MONIFTY500",
+      "close": 24.86,
+      "pct_chg": 1.1
+    },
+    {
+      "symbol": "MULTICAP",
+      "close": 17.27,
+      "pct_chg": 0.99
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "close": 11410.0,
+      "pct_chg": 6.65
+    },
+    {
+      "symbol": "NELCAST",
+      "close": 171.55,
+      "pct_chg": 6.73
+    },
+    {
+      "symbol": "NEOGEN",
+      "close": 3009.1,
+      "pct_chg": 3.37
+    },
+    {
+      "symbol": "NIF100BEES",
+      "close": 284.75,
+      "pct_chg": 0.85
+    },
+    {
+      "symbol": "NINSYS",
+      "close": 1264.9,
+      "pct_chg": 5.46
+    },
+    {
+      "symbol": "NYKAA",
+      "close": 370.4,
+      "pct_chg": 4.32
+    },
+    {
+      "symbol": "OMFREIGHT",
+      "close": 126.09,
+      "pct_chg": 6.81
+    },
+    {
+      "symbol": "ORCHPHARMA",
+      "close": 1143.45,
+      "pct_chg": 5.35
+    },
+    {
+      "symbol": "PARAGMILK",
+      "close": 369.1,
+      "pct_chg": 3.3
+    },
+    {
+      "symbol": "PDSL",
+      "close": 472.05,
+      "pct_chg": 1.44
+    },
+    {
+      "symbol": "PHARMABEES",
+      "close": 31.2,
+      "pct_chg": 1.33
+    },
+    {
+      "symbol": "PPLPHARMA",
+      "close": 253.77,
+      "pct_chg": 1.91
+    },
+    {
+      "symbol": "PRIVISCL",
+      "close": 3874.3,
+      "pct_chg": 3.69
+    },
+    {
+      "symbol": "QPOWER",
+      "close": 1754.9,
+      "pct_chg": 2.48
+    },
+    {
+      "symbol": "RACLGEAR",
+      "close": 1972.9,
+      "pct_chg": 11.26
+    },
+    {
+      "symbol": "RAYMOND",
+      "close": 1403.7,
+      "pct_chg": 8.1
+    },
+    {
+      "symbol": "REGAAL",
+      "close": 105.04,
+      "pct_chg": 10.58
+    },
+    {
+      "symbol": "ROSSTECH",
+      "close": 1709.8,
+      "pct_chg": 11.37
+    },
+    {
+      "symbol": "RPEL",
+      "close": 2095.7,
+      "pct_chg": 1.79
+    },
+    {
+      "symbol": "SAILIFE",
+      "close": 2007.7,
+      "pct_chg": 7.66
+    },
+    {
+      "symbol": "SAMBHV",
+      "close": 186.6,
+      "pct_chg": 4.46
+    },
+    {
+      "symbol": "SANSERA",
+      "close": 5187.8,
+      "pct_chg": 1.72
     }
   ],
   "new_lows": [
     {
+      "symbol": "AAKASH",
+      "close": 7.11,
+      "pct_chg": -1.66
+    },
+    {
+      "symbol": "AARVI",
+      "close": 116.35,
+      "pct_chg": -4.16
+    },
+    {
       "symbol": "AAVAS",
-      "close": 1067.9,
-      "pct_chg": -0.73
+      "close": 1050.7,
+      "pct_chg": -1.61
     },
     {
-      "symbol": "AFSL",
-      "close": 201.0,
-      "pct_chg": -0.19
+      "symbol": "ABSLLIQUID",
+      "close": 999.99,
+      "pct_chg": -0.0
     },
     {
-      "symbol": "ARCHIES",
-      "close": 10.4,
-      "pct_chg": -1.89
+      "symbol": "ACEINTEG",
+      "close": 15.22,
+      "pct_chg": -7.48
     },
     {
-      "symbol": "ARIHANTSUP",
-      "close": 185.32,
+      "symbol": "AKG",
+      "close": 8.16,
       "pct_chg": -3.09
     },
     {
       "symbol": "ASALCBR",
-      "close": 502.95,
-      "pct_chg": -1.42
+      "close": 502.85,
+      "pct_chg": -0.02
     },
     {
       "symbol": "ASIANTILES",
-      "close": 39.63,
-      "pct_chg": -1.15
+      "close": 39.61,
+      "pct_chg": -0.05
     },
     {
-      "symbol": "ATUL",
-      "close": 5005.0,
-      "pct_chg": -0.27
+      "symbol": "ASMS",
+      "close": 4.85,
+      "pct_chg": -1.42
     },
     {
-      "symbol": "AXITA",
-      "close": 7.15,
-      "pct_chg": -0.14
+      "symbol": "AWL",
+      "close": 163.48,
+      "pct_chg": -1.2
     },
     {
       "symbol": "BANSALWIRE",
-      "close": 52.94,
-      "pct_chg": -3.36
-    },
-    {
-      "symbol": "BATAINDIA",
-      "close": 597.9,
-      "pct_chg": -1.96
-    },
-    {
-      "symbol": "BIGBLOC",
-      "close": 32.05,
-      "pct_chg": -0.68
-    },
-    {
-      "symbol": "BOHRAIND",
-      "close": 11.71,
-      "pct_chg": -1.18
-    },
-    {
-      "symbol": "CENTURYPLY",
-      "close": 616.8,
-      "pct_chg": -0.49
-    },
-    {
-      "symbol": "CHAMBLFERT",
-      "close": 353.15,
-      "pct_chg": -0.73
-    },
-    {
-      "symbol": "CREDITACC",
-      "close": 939.0,
-      "pct_chg": -2.17
-    },
-    {
-      "symbol": "CROMPTON",
-      "close": 192.0,
-      "pct_chg": -0.81
-    },
-    {
-      "symbol": "DIAMINESQ",
-      "close": 210.94,
-      "pct_chg": -2.75
-    },
-    {
-      "symbol": "DIGITIDE",
-      "close": 57.62,
-      "pct_chg": -0.74
-    },
-    {
-      "symbol": "EQUITASBNK",
-      "close": 49.98,
-      "pct_chg": -0.7
-    },
-    {
-      "symbol": "EUROBOND",
-      "close": 123.86,
-      "pct_chg": -2.31
-    },
-    {
-      "symbol": "EUROTEXIND",
-      "close": 10.94,
-      "pct_chg": -4.87
-    },
-    {
-      "symbol": "GMRP&UI",
-      "close": 86.37,
-      "pct_chg": -2.55
-    },
-    {
-      "symbol": "GODAVARIB",
-      "close": 190.18,
-      "pct_chg": -2.12
-    },
-    {
-      "symbol": "GRMOVER",
-      "close": 73.89,
-      "pct_chg": -0.85
-    },
-    {
-      "symbol": "GSFC",
-      "close": 134.6,
-      "pct_chg": -0.75
-    },
-    {
-      "symbol": "GUJAPOLLO",
-      "close": 316.2,
-      "pct_chg": -1.69
-    },
-    {
-      "symbol": "HEIDELBERG",
-      "close": 117.55,
-      "pct_chg": -0.38
-    },
-    {
-      "symbol": "IITL",
-      "close": 96.14,
-      "pct_chg": -0.26
-    },
-    {
-      "symbol": "INDIASHLTR",
-      "close": 606.1,
-      "pct_chg": -1.59
-    },
-    {
-      "symbol": "INDOTHAI",
-      "close": 26.78,
-      "pct_chg": -0.67
-    },
-    {
-      "symbol": "INOXWIND",
-      "close": 51.9,
-      "pct_chg": -1.14
-    },
-    {
-      "symbol": "INTENTECH",
-      "close": 50.01,
-      "pct_chg": -6.78
-    },
-    {
-      "symbol": "IONEXCHANG",
-      "close": 259.55,
-      "pct_chg": -1.76
-    },
-    {
-      "symbol": "ISHANCH",
-      "close": 35.89,
-      "pct_chg": -3.86
-    },
-    {
-      "symbol": "JBMA",
-      "close": 465.45,
+      "close": 52.42,
       "pct_chg": -0.98
     },
     {
-      "symbol": "KEC",
-      "close": 283.75,
+      "symbol": "BCONCEPTS",
+      "close": 113.2,
+      "pct_chg": -7.43
+    },
+    {
+      "symbol": "BHAGCHEM",
+      "close": 170.46,
+      "pct_chg": -1.39
+    },
+    {
+      "symbol": "BIGBLOC",
+      "close": 31.76,
+      "pct_chg": -0.9
+    },
+    {
+      "symbol": "CCCL",
+      "close": 9.93,
+      "pct_chg": -3.69
+    },
+    {
+      "symbol": "CENTEXT",
+      "close": 16.26,
+      "pct_chg": -1.99
+    },
+    {
+      "symbol": "CHAMBLFERT",
+      "close": 349.35,
+      "pct_chg": -1.08
+    },
+    {
+      "symbol": "CREDITACC",
+      "close": 937.25,
+      "pct_chg": -0.19
+    },
+    {
+      "symbol": "DBCORP",
+      "close": 140.86,
+      "pct_chg": -0.99
+    },
+    {
+      "symbol": "DBREALTY",
+      "close": 77.1,
+      "pct_chg": -3.47
+    },
+    {
+      "symbol": "DGCONTENT",
+      "close": 19.73,
+      "pct_chg": -0.8
+    },
+    {
+      "symbol": "DHRUV",
+      "close": 17.89,
+      "pct_chg": -1.97
+    },
+    {
+      "symbol": "DIGIDRIVE",
+      "close": 16.55,
+      "pct_chg": -4.94
+    },
+    {
+      "symbol": "DRCSYSTEMS",
+      "close": 9.93,
+      "pct_chg": -2.07
+    },
+    {
+      "symbol": "ENIL",
+      "close": 74.48,
+      "pct_chg": -2.78
+    },
+    {
+      "symbol": "EQUITASBNK",
+      "close": 48.85,
       "pct_chg": -2.26
     },
     {
-      "symbol": "KOKUYOCMLN",
-      "close": 67.18,
-      "pct_chg": -0.4
+      "symbol": "EXXARO",
+      "close": 5.93,
+      "pct_chg": -2.47
+    },
+    {
+      "symbol": "GENCON",
+      "close": 24.76,
+      "pct_chg": -0.8
+    },
+    {
+      "symbol": "GODAVARIB",
+      "close": 184.56,
+      "pct_chg": -2.96
+    },
+    {
+      "symbol": "GSLSU",
+      "close": 21.0,
+      "pct_chg": -2.91
+    },
+    {
+      "symbol": "GUJAPOLLO",
+      "close": 306.05,
+      "pct_chg": -3.21
+    },
+    {
+      "symbol": "HEIDELBERG",
+      "close": 116.89,
+      "pct_chg": -0.56
+    },
+    {
+      "symbol": "HGS",
+      "close": 328.0,
+      "pct_chg": -0.79
+    },
+    {
+      "symbol": "HITECHGEAR",
+      "close": 451.7,
+      "pct_chg": -2.73
+    },
+    {
+      "symbol": "INDIACEM",
+      "close": 289.2,
+      "pct_chg": -4.44
+    },
+    {
+      "symbol": "INDOTHAI",
+      "close": 26.29,
+      "pct_chg": -1.83
+    },
+    {
+      "symbol": "INNOVANA",
+      "close": 265.3,
+      "pct_chg": -1.59
+    },
+    {
+      "symbol": "INOXWIND",
+      "close": 51.34,
+      "pct_chg": -1.08
+    },
+    {
+      "symbol": "INTENTECH",
+      "close": 43.17,
+      "pct_chg": -13.68
+    },
+    {
+      "symbol": "INTERARCH",
+      "close": 298.25,
+      "pct_chg": -5.09
+    },
+    {
+      "symbol": "KKCL",
+      "close": 405.5,
+      "pct_chg": -0.98
     },
     {
       "symbol": "LAXMICOT",
-      "close": 11.21,
-      "pct_chg": -0.53
+      "close": 11.14,
+      "pct_chg": -0.62
     },
     {
       "symbol": "LFIC",
-      "close": 107.16,
-      "pct_chg": -3.46
+      "close": 102.4,
+      "pct_chg": -4.44
     },
     {
       "symbol": "LIQUID",
@@ -977,1238 +997,1288 @@
       "pct_chg": 0.0
     },
     {
-      "symbol": "MAPMYINDIA",
-      "close": 793.05,
-      "pct_chg": -0.55
+      "symbol": "LIQUIDBEES",
+      "close": 999.99,
+      "pct_chg": -0.0
     },
     {
-      "symbol": "MEDICO",
-      "close": 17.35,
-      "pct_chg": -3.66
+      "symbol": "LIQUIDETF",
+      "close": 999.99,
+      "pct_chg": -0.0
     },
     {
-      "symbol": "MINDTECK",
-      "close": 125.36,
-      "pct_chg": -0.43
+      "symbol": "LIQUIDSBI",
+      "close": 999.99,
+      "pct_chg": -0.0
     },
     {
-      "symbol": "MOKSH",
-      "close": 8.21,
-      "pct_chg": -0.36
+      "symbol": "LPDC",
+      "close": 5.52,
+      "pct_chg": -1.43
+    },
+    {
+      "symbol": "MEDIASSIST",
+      "close": 266.65,
+      "pct_chg": -1.68
     },
     {
       "symbol": "NATHBIOGEN",
-      "close": 126.93,
-      "pct_chg": -1.17
+      "close": 126.64,
+      "pct_chg": -0.23
     },
     {
-      "symbol": "NTPCGREEN",
-      "close": 80.98,
-      "pct_chg": -0.21
+      "symbol": "NEXTMEDIA",
+      "close": 2.8,
+      "pct_chg": -2.78
     },
     {
       "symbol": "OSWALAGRO",
-      "close": 29.68,
-      "pct_chg": -0.17
+      "close": 29.07,
+      "pct_chg": -2.06
+    },
+    {
+      "symbol": "PASHUPATI",
+      "close": 25.46,
+      "pct_chg": -9.68
     },
     {
       "symbol": "PICCADIL",
-      "close": 498.95,
-      "pct_chg": -0.06
+      "close": 470.1,
+      "pct_chg": -5.78
     },
     {
-      "symbol": "PNCINFRA",
-      "close": 114.88,
-      "pct_chg": -1.58
-    },
-    {
-      "symbol": "PRAKASH",
-      "close": 107.35,
-      "pct_chg": -1.49
-    },
-    {
-      "symbol": "PRAKASHSTL",
-      "close": 3.12,
-      "pct_chg": -0.95
+      "symbol": "PRITI",
+      "close": 26.67,
+      "pct_chg": -1.59
     },
     {
       "symbol": "PUNJABCHEM",
-      "close": 856.45,
-      "pct_chg": -0.44
+      "close": 855.9,
+      "pct_chg": -0.06
     },
     {
       "symbol": "RADAAN",
       "close": 2.41,
-      "pct_chg": -5.49
+      "pct_chg": 0.0
     },
     {
       "symbol": "RALLIS",
-      "close": 182.6,
-      "pct_chg": -0.69
-    },
-    {
-      "symbol": "REPL",
-      "close": 49.99,
-      "pct_chg": -0.02
+      "close": 180.6,
+      "pct_chg": -1.1
     },
     {
       "symbol": "RHETAN",
       "close": 12.5,
-      "pct_chg": -0.08
+      "pct_chg": 0.0
     },
     {
-      "symbol": "RUCHIRA",
-      "close": 94.48,
-      "pct_chg": -0.25
-    },
-    {
-      "symbol": "SAMBHAAV",
-      "close": 4.95,
-      "pct_chg": -0.4
-    },
-    {
-      "symbol": "SEPC",
-      "close": 4.6,
-      "pct_chg": -1.5
-    },
-    {
-      "symbol": "SOMICONVEY",
-      "close": 72.54,
-      "pct_chg": -2.05
-    },
-    {
-      "symbol": "SUNCLAY",
-      "close": 1004.8,
+      "symbol": "RICOAUTO",
+      "close": 90.45,
       "pct_chg": -0.95
     },
     {
-      "symbol": "SUPREMEIND",
-      "close": 3146.3,
-      "pct_chg": -2.53
+      "symbol": "RUCHIRA",
+      "close": 94.11,
+      "pct_chg": -0.39
+    },
+    {
+      "symbol": "SCODATUBES",
+      "close": 87.14,
+      "pct_chg": -2.25
+    },
+    {
+      "symbol": "SECURKLOUD",
+      "close": 9.75,
+      "pct_chg": -5.52
+    },
+    {
+      "symbol": "SEPC",
+      "close": 4.23,
+      "pct_chg": -8.04
+    },
+    {
+      "symbol": "SPANDANA",
+      "close": 169.05,
+      "pct_chg": -0.42
+    },
+    {
+      "symbol": "SRGHFL",
+      "close": 97.08,
+      "pct_chg": -3.87
+    },
+    {
+      "symbol": "SUNCLAY",
+      "close": 985.2,
+      "pct_chg": -1.95
     },
     {
       "symbol": "SUYOG",
-      "close": 432.3,
-      "pct_chg": -0.53
+      "close": 424.5,
+      "pct_chg": -1.8
     },
     {
       "symbol": "SUZLON",
-      "close": 35.2,
-      "pct_chg": -1.29
+      "close": 34.88,
+      "pct_chg": -0.91
     },
     {
-      "symbol": "TCIEXP",
-      "close": 386.45,
-      "pct_chg": -0.23
+      "symbol": "SWIGGY",
+      "close": 174.7,
+      "pct_chg": -1.5
     },
     {
-      "symbol": "TIRUMALCHM",
-      "close": 113.69,
-      "pct_chg": -1.91
+      "symbol": "TECILCHEM",
+      "close": 7.19,
+      "pct_chg": -13.27
     },
     {
-      "symbol": "TVVISION",
-      "close": 1.83,
-      "pct_chg": -4.69
+      "symbol": "THEINVEST",
+      "close": 82.58,
+      "pct_chg": -1.13
+    },
+    {
+      "symbol": "TRUALT",
+      "close": 297.0,
+      "pct_chg": -3.21
     },
     {
       "symbol": "VAIBHAVGBL",
-      "close": 149.97,
-      "pct_chg": -5.87
+      "close": 144.5,
+      "pct_chg": -3.65
+    },
+    {
+      "symbol": "VENTIVE",
+      "close": 522.2,
+      "pct_chg": -0.89
     },
     {
       "symbol": "VERANDA",
-      "close": 20.5,
-      "pct_chg": -2.38
+      "close": 19.22,
+      "pct_chg": -6.24
     },
     {
       "symbol": "VIKASECO",
       "close": 0.95,
-      "pct_chg": -1.04
-    },
-    {
-      "symbol": "ZENITHEXPO",
-      "close": 160.28,
-      "pct_chg": -3.64
-    },
-    {
-      "symbol": "BLUECHIP",
-      "close": 1.42,
       "pct_chg": 0.0
     },
     {
+      "symbol": "VIPIND",
+      "close": 233.85,
+      "pct_chg": -3.53
+    },
+    {
+      "symbol": "ZENITHEXPO",
+      "close": 160.18,
+      "pct_chg": -0.06
+    },
+    {
+      "symbol": "BLUECHIP",
+      "close": 1.4,
+      "pct_chg": -1.41
+    },
+    {
+      "symbol": "ADVENTHTL",
+      "close": 114.97,
+      "pct_chg": -0.99
+    },
+    {
       "symbol": "BUILDPRO",
-      "close": 162.02,
-      "pct_chg": -1.0
+      "close": 149.18,
+      "pct_chg": -7.92
     },
     {
-      "symbol": "BONLON",
-      "close": 30.81,
-      "pct_chg": -2.9
+      "symbol": "KIRLFER",
+      "close": 379.55,
+      "pct_chg": -1.65
     },
     {
-      "symbol": "TCC",
-      "close": 36.2,
-      "pct_chg": -0.36
+      "symbol": "CSM",
+      "close": 77.98,
+      "pct_chg": -1.22
     },
     {
-      "symbol": "ELITECON",
-      "close": 3.18,
-      "pct_chg": -4.79
+      "symbol": "ANNAPURNA",
+      "close": 100.06,
+      "pct_chg": -2.92
     },
     {
-      "symbol": "MCCHRLS-B",
-      "close": 570.85,
-      "pct_chg": -4.06
-    },
-    {
-      "symbol": "ONIDA",
-      "close": 21.28,
-      "pct_chg": -9.98
+      "symbol": "ARCL",
+      "close": 197.5,
+      "pct_chg": -4.13
     },
     {
       "symbol": "BRAHMINFRA",
-      "close": 139.67,
-      "pct_chg": -3.11
+      "close": 138.84,
+      "pct_chg": -0.59
     },
     {
-      "symbol": "CHEMCRUX",
-      "close": 75.61,
-      "pct_chg": -0.5
+      "symbol": "DHATRE",
+      "close": 3.61,
+      "pct_chg": -1.9
+    },
+    {
+      "symbol": "HINDADH",
+      "close": 282.2,
+      "pct_chg": -1.41
     },
     {
       "symbol": "HRYNSHP",
-      "close": 86.03,
-      "pct_chg": -1.11
+      "close": 85.05,
+      "pct_chg": -1.14
+    },
+    {
+      "symbol": "INDOKEM",
+      "close": 489.9,
+      "pct_chg": -2.36
     },
     {
       "symbol": "JENBURPH",
-      "close": 864.9,
-      "pct_chg": -2.66
+      "close": 859.7,
+      "pct_chg": -0.6
     },
     {
-      "symbol": "RRECL",
-      "close": 106.53,
-      "pct_chg": -4.74
-    },
-    {
-      "symbol": "SAYAJIIND",
-      "close": 98.69,
-      "pct_chg": -5.01
-    },
-    {
-      "symbol": "SIMPLXREA",
-      "close": 112.36,
-      "pct_chg": -1.0
-    },
-    {
-      "symbol": "SWARNSAR",
-      "close": 33.39,
-      "pct_chg": -2.08
+      "symbol": "SHILGRAVQ",
+      "close": 126.73,
+      "pct_chg": -10.12
     },
     {
       "symbol": "TOYAMSL",
       "close": 0.58,
-      "pct_chg": -3.33
-    },
-    {
-      "symbol": "TRANSCOR",
-      "close": 22.8,
-      "pct_chg": -1.51
-    },
-    {
-      "symbol": "VADILENT",
-      "close": 8360.0,
-      "pct_chg": -1.17
-    },
-    {
-      "symbol": "VIRTUALG",
-      "close": 0.4,
       "pct_chg": 0.0
     },
     {
-      "symbol": "SHANKESH",
-      "close": 71.78,
-      "pct_chg": -0.97
+      "symbol": "TRANSCOR",
+      "close": 22.03,
+      "pct_chg": -3.38
+    },
+    {
+      "symbol": "VIRTUALG",
+      "close": 0.39,
+      "pct_chg": -2.5
     },
     {
       "symbol": "AGASTYAEN",
-      "close": 40.0,
-      "pct_chg": -1.98
+      "close": 38.42,
+      "pct_chg": -3.95
     },
     {
-      "symbol": "BELDING",
-      "close": 741.65,
-      "pct_chg": -1.31
+      "symbol": "ACEVECTOR",
+      "close": 18.35,
+      "pct_chg": -2.65
     },
     {
-      "symbol": "INDTONER",
-      "close": 42.53,
-      "pct_chg": -3.23
+      "symbol": "SHAHINVEST",
+      "close": 132.91,
+      "pct_chg": -3.51
+    },
+    {
+      "symbol": "FUSIONCX",
+      "close": 265.0,
+      "pct_chg": -2.07
     }
   ],
   "up_4pct": [
     {
-      "symbol": "SAKSOFT",
-      "close": 141.27,
-      "pct_chg": 19.99
+      "symbol": "SGLRES",
+      "close": 2.79,
+      "pct_chg": 35.44
+    },
+    {
+      "symbol": "ENNATURE",
+      "close": 245.41,
+      "pct_chg": 28.46
+    },
+    {
+      "symbol": "SUDARSHAN",
+      "close": 32.3,
+      "pct_chg": 23.38
+    },
+    {
+      "symbol": "AURIONPRO",
+      "close": 680.15,
+      "pct_chg": 22.58
+    },
+    {
+      "symbol": "MKPL",
+      "close": 4.53,
+      "pct_chg": 21.77
     },
     {
       "symbol": "TRU",
-      "close": 5.49,
-      "pct_chg": 19.87
+      "close": 6.63,
+      "pct_chg": 20.77
     },
     {
-      "symbol": "ORCHASP",
-      "close": 1.34,
-      "pct_chg": 19.64
+      "symbol": "UMAEXPORTS",
+      "close": 25.37,
+      "pct_chg": 20.18
     },
     {
-      "symbol": "OLAELEC",
-      "close": 34.11,
-      "pct_chg": 18.27
+      "symbol": "GOLDTECH",
+      "close": 47.41,
+      "pct_chg": 19.21
     },
     {
-      "symbol": "BONLON-RE",
-      "close": 0.79,
-      "pct_chg": 16.18
-    },
-    {
-      "symbol": "QUICKHEAL",
-      "close": 169.31,
-      "pct_chg": 14.41
-    },
-    {
-      "symbol": "SYNCOMF",
-      "close": 29.95,
-      "pct_chg": 11.88
+      "symbol": "SHUKRAMED",
+      "close": 101.56,
+      "pct_chg": 18.85
     },
     {
       "symbol": "CARRARO",
-      "close": 572.9,
-      "pct_chg": 10.3
+      "close": 678.4,
+      "pct_chg": 18.42
     },
     {
-      "symbol": "SOMATEX",
-      "close": 77.8,
-      "pct_chg": 10.0
+      "symbol": "BBOX",
+      "close": 1073.8,
+      "pct_chg": 18.01
     },
     {
-      "symbol": "EMUDHRA",
-      "close": 442.65,
-      "pct_chg": 9.99
+      "symbol": "MLKFOOD",
+      "close": 126.74,
+      "pct_chg": 17.93
     },
     {
-      "symbol": "GOYALALUM",
-      "close": 8.98,
-      "pct_chg": 9.91
+      "symbol": "DOLLEX",
+      "close": 48.53,
+      "pct_chg": 17.71
     },
     {
-      "symbol": "RAMANEWS",
-      "close": 25.87,
-      "pct_chg": 9.9
+      "symbol": "RRECL",
+      "close": 125.09,
+      "pct_chg": 17.42
     },
     {
-      "symbol": "MOL",
-      "close": 55.62,
-      "pct_chg": 9.88
+      "symbol": "APCOTEXIND",
+      "close": 568.8,
+      "pct_chg": 16.93
     },
     {
-      "symbol": "COFFEEDAY",
-      "close": 30.21,
-      "pct_chg": 9.18
-    },
-    {
-      "symbol": "TRIVENI",
-      "close": 265.84,
-      "pct_chg": 8.98
-    },
-    {
-      "symbol": "VAISHALI",
-      "close": 7.3,
-      "pct_chg": 8.96
-    },
-    {
-      "symbol": "KSHINTL",
-      "close": 1107.9,
-      "pct_chg": 8.62
-    },
-    {
-      "symbol": "STUDDS",
-      "close": 461.5,
-      "pct_chg": 8.33
-    },
-    {
-      "symbol": "WPIL",
-      "close": 369.5,
-      "pct_chg": 8.25
-    },
-    {
-      "symbol": "EPACKPEB",
-      "close": 213.27,
-      "pct_chg": 8.16
-    },
-    {
-      "symbol": "INDIGOPNTS",
-      "close": 1123.6,
-      "pct_chg": 7.99
-    },
-    {
-      "symbol": "TATACHEM",
-      "close": 709.1,
-      "pct_chg": 7.99
-    },
-    {
-      "symbol": "PRECWIRE",
-      "close": 416.75,
-      "pct_chg": 7.94
-    },
-    {
-      "symbol": "ARTNIRMAN",
-      "close": 39.99,
-      "pct_chg": 7.73
-    },
-    {
-      "symbol": "PCJEWELLER",
-      "close": 15.16,
-      "pct_chg": 7.52
-    },
-    {
-      "symbol": "PACIFICI",
-      "close": 135.0,
-      "pct_chg": 7.13
-    },
-    {
-      "symbol": "PARAS",
-      "close": 1533.5,
-      "pct_chg": 7.1
-    },
-    {
-      "symbol": "NIITMTS",
-      "close": 182.65,
-      "pct_chg": 6.82
-    },
-    {
-      "symbol": "TCPLPACK",
-      "close": 4537.3,
-      "pct_chg": 6.69
-    },
-    {
-      "symbol": "INDOCO",
-      "close": 244.97,
-      "pct_chg": 6.64
-    },
-    {
-      "symbol": "XELPMOC",
-      "close": 80.41,
-      "pct_chg": 6.63
-    },
-    {
-      "symbol": "RANASUG",
-      "close": 13.27,
-      "pct_chg": 6.59
-    },
-    {
-      "symbol": "RENUKA",
-      "close": 20.77,
-      "pct_chg": 6.57
-    },
-    {
-      "symbol": "KRISHNADEF",
-      "close": 1525.4,
-      "pct_chg": 6.51
-    },
-    {
-      "symbol": "SPMLINFRA",
-      "close": 140.8,
-      "pct_chg": 6.43
-    },
-    {
-      "symbol": "NKIND",
-      "close": 59.95,
-      "pct_chg": 6.39
-    },
-    {
-      "symbol": "REMSONSIND",
-      "close": 86.83,
-      "pct_chg": 6.24
-    },
-    {
-      "symbol": "JAGRAN",
-      "close": 66.84,
-      "pct_chg": 6.23
-    },
-    {
-      "symbol": "TIGERLOGS",
-      "close": 31.84,
-      "pct_chg": 6.17
-    },
-    {
-      "symbol": "ADDIND",
-      "close": 74.87,
-      "pct_chg": 5.9
-    },
-    {
-      "symbol": "RATNAVEER",
-      "close": 480.05,
-      "pct_chg": 5.88
-    },
-    {
-      "symbol": "BAJAJHIND",
-      "close": 18.37,
-      "pct_chg": 5.88
-    },
-    {
-      "symbol": "SWANCORP",
-      "close": 239.71,
-      "pct_chg": 5.86
-    },
-    {
-      "symbol": "SHK",
-      "close": 140.04,
-      "pct_chg": 5.65
-    },
-    {
-      "symbol": "AIROLAM",
-      "close": 103.99,
-      "pct_chg": 5.62
-    },
-    {
-      "symbol": "PARAGMILK",
-      "close": 357.3,
-      "pct_chg": 5.57
-    },
-    {
-      "symbol": "BESTAGRO",
-      "close": 14.38,
-      "pct_chg": 5.5
-    },
-    {
-      "symbol": "SGMART",
-      "close": 803.45,
-      "pct_chg": 5.5
-    },
-    {
-      "symbol": "IVALUE",
-      "close": 239.65,
-      "pct_chg": 5.35
-    },
-    {
-      "symbol": "SBCL",
-      "close": 1181.2,
-      "pct_chg": 5.2
-    },
-    {
-      "symbol": "VIKRAMSOLR",
-      "close": 147.08,
-      "pct_chg": 5.16
-    },
-    {
-      "symbol": "SAHLIBHFI",
-      "close": 86.19,
-      "pct_chg": 5.14
-    },
-    {
-      "symbol": "IBULLSLTD",
-      "close": 29.67,
-      "pct_chg": 5.1
-    },
-    {
-      "symbol": "SKYWAYS",
-      "close": 121.33,
-      "pct_chg": 5.1
-    },
-    {
-      "symbol": "INOXGREEN",
-      "close": 111.92,
-      "pct_chg": 5.07
-    },
-    {
-      "symbol": "CORONA",
-      "close": 2364.6,
-      "pct_chg": 5.03
-    },
-    {
-      "symbol": "KAPSTON",
-      "close": 632.85,
-      "pct_chg": 5.03
-    },
-    {
-      "symbol": "GROWW",
-      "close": 241.09,
-      "pct_chg": 5.02
-    },
-    {
-      "symbol": "MADHAVIPL",
-      "close": 8.37,
-      "pct_chg": 5.02
-    },
-    {
-      "symbol": "EASTSILK",
-      "close": 105.28,
-      "pct_chg": 5.0
-    },
-    {
-      "symbol": "TOKYOPLAST",
-      "close": 101.69,
-      "pct_chg": 5.0
-    },
-    {
-      "symbol": "RELINFRA",
-      "close": 62.24,
-      "pct_chg": 4.99
-    },
-    {
-      "symbol": "ADROITINFO",
-      "close": 17.66,
-      "pct_chg": 4.99
-    },
-    {
-      "symbol": "HINDCON",
-      "close": 31.59,
-      "pct_chg": 4.99
-    },
-    {
-      "symbol": "NEUEON",
-      "close": 11.57,
-      "pct_chg": 4.99
-    },
-    {
-      "symbol": "UTLSOLAR",
-      "close": 326.4,
-      "pct_chg": 4.99
-    },
-    {
-      "symbol": "BNALTD",
-      "close": 549.8,
-      "pct_chg": 4.99
-    },
-    {
-      "symbol": "BI",
-      "close": 99.24,
-      "pct_chg": 4.99
-    },
-    {
-      "symbol": "TMCV",
-      "close": 433.55,
-      "pct_chg": 4.99
-    },
-    {
-      "symbol": "TIKONA",
-      "close": 38.55,
-      "pct_chg": 4.98
-    },
-    {
-      "symbol": "MAWANASUG",
-      "close": 161.33,
-      "pct_chg": 4.98
-    },
-    {
-      "symbol": "RUSHIL",
-      "close": 22.0,
-      "pct_chg": 4.96
-    },
-    {
-      "symbol": "A2ZINFRA",
-      "close": 15.27,
-      "pct_chg": 4.95
-    },
-    {
-      "symbol": "DIACABS",
-      "close": 381.95,
-      "pct_chg": 4.93
-    },
-    {
-      "symbol": "EKI",
-      "close": 74.01,
-      "pct_chg": 4.92
-    },
-    {
-      "symbol": "AEROPLANE",
-      "close": 258.05,
-      "pct_chg": 4.92
-    },
-    {
-      "symbol": "LCCINFOTEC",
-      "close": 3.64,
-      "pct_chg": 4.9
-    },
-    {
-      "symbol": "RBLBANK",
-      "close": 408.9,
-      "pct_chg": 4.85
-    },
-    {
-      "symbol": "NINSYS",
-      "close": 1199.4,
-      "pct_chg": 4.85
-    },
-    {
-      "symbol": "WIPL",
-      "close": 169.9,
-      "pct_chg": 4.84
-    },
-    {
-      "symbol": "MIDWESTLTD",
-      "close": 1021.45,
-      "pct_chg": 4.81
-    },
-    {
-      "symbol": "BCLIND",
-      "close": 28.5,
-      "pct_chg": 4.78
-    },
-    {
-      "symbol": "SIGMAADV",
-      "close": 1058.55,
-      "pct_chg": 4.77
-    },
-    {
-      "symbol": "BANKINDIA",
-      "close": 168.59,
-      "pct_chg": 4.73
-    },
-    {
-      "symbol": "MERCANTILE",
-      "close": 21.28,
-      "pct_chg": 4.72
-    },
-    {
-      "symbol": "DCMSRIND",
-      "close": 66.37,
-      "pct_chg": 4.67
-    },
-    {
-      "symbol": "KAMANWALA",
-      "close": 17.34,
-      "pct_chg": 4.65
-    },
-    {
-      "symbol": "KEYFINSERV",
-      "close": 215.87,
-      "pct_chg": 4.64
-    },
-    {
-      "symbol": "MAGADSUGAR",
-      "close": 627.15,
-      "pct_chg": 4.62
-    },
-    {
-      "symbol": "ECLERX",
-      "close": 1584.8,
-      "pct_chg": 4.61
-    },
-    {
-      "symbol": "RMDRIP",
-      "close": 19.49,
-      "pct_chg": 4.56
-    },
-    {
-      "symbol": "AARTIPHARM",
-      "close": 1119.5,
-      "pct_chg": 4.56
-    },
-    {
-      "symbol": "LANDSMILL",
-      "close": 0.69,
-      "pct_chg": 4.55
-    },
-    {
-      "symbol": "AHLWEST",
-      "close": 533.1,
-      "pct_chg": 4.53
-    },
-    {
-      "symbol": "DIGIDRIVE",
-      "close": 17.41,
-      "pct_chg": 4.5
-    },
-    {
-      "symbol": "REGENCERAM",
-      "close": 30.3,
-      "pct_chg": 4.48
-    },
-    {
-      "symbol": "VNL",
-      "close": 118.89,
-      "pct_chg": 4.47
-    },
-    {
-      "symbol": "KMSUGAR",
-      "close": 35.88,
-      "pct_chg": 4.45
-    },
-    {
-      "symbol": "TATAINVEST",
-      "close": 640.7,
-      "pct_chg": 4.42
+      "symbol": "TEMBO",
+      "close": 56.29,
+      "pct_chg": 16.06
     },
     {
       "symbol": "CHEMPLASTS",
-      "close": 272.8,
-      "pct_chg": 4.4
+      "close": 316.55,
+      "pct_chg": 16.04
+    },
+    {
+      "symbol": "RAMANEWS",
+      "close": 29.96,
+      "pct_chg": 15.81
+    },
+    {
+      "symbol": "MANCREDIT",
+      "close": 304.7,
+      "pct_chg": 14.51
+    },
+    {
+      "symbol": "QUICKHEAL",
+      "close": 193.81,
+      "pct_chg": 14.47
+    },
+    {
+      "symbol": "SAMBHAAV",
+      "close": 5.66,
+      "pct_chg": 14.34
+    },
+    {
+      "symbol": "HSCL",
+      "close": 614.1,
+      "pct_chg": 13.82
+    },
+    {
+      "symbol": "NDL",
+      "close": 2.4,
+      "pct_chg": 13.74
+    },
+    {
+      "symbol": "SHIVAMILLS",
+      "close": 74.65,
+      "pct_chg": 13.28
+    },
+    {
+      "symbol": "GULFPETRO",
+      "close": 67.01,
+      "pct_chg": 12.89
+    },
+    {
+      "symbol": "VIKRAMSOLR",
+      "close": 165.96,
+      "pct_chg": 12.84
+    },
+    {
+      "symbol": "SOLARWORLD",
+      "close": 122.0,
+      "pct_chg": 12.53
+    },
+    {
+      "symbol": "BLACKROSE",
+      "close": 112.82,
+      "pct_chg": 12.44
+    },
+    {
+      "symbol": "AVALON",
+      "close": 2218.0,
+      "pct_chg": 12.32
+    },
+    {
+      "symbol": "CENTUM",
+      "close": 4698.3,
+      "pct_chg": 12.27
+    },
+    {
+      "symbol": "WEBELSOLAR",
+      "close": 76.98,
+      "pct_chg": 12.12
+    },
+    {
+      "symbol": "ORCHASP",
+      "close": 1.5,
+      "pct_chg": 11.94
+    },
+    {
+      "symbol": "SOMATEX",
+      "close": 86.96,
+      "pct_chg": 11.77
+    },
+    {
+      "symbol": "LIKHITHA",
+      "close": 210.19,
+      "pct_chg": 11.71
+    },
+    {
+      "symbol": "ACI",
+      "close": 536.25,
+      "pct_chg": 11.68
+    },
+    {
+      "symbol": "VINYLINDIA",
+      "close": 265.15,
+      "pct_chg": 11.51
+    },
+    {
+      "symbol": "RATEGAIN",
+      "close": 680.0,
+      "pct_chg": 11.44
+    },
+    {
+      "symbol": "ROSSTECH",
+      "close": 1709.8,
+      "pct_chg": 11.37
+    },
+    {
+      "symbol": "SHRIKRISH",
+      "close": 33.45,
+      "pct_chg": 11.28
+    },
+    {
+      "symbol": "RACLGEAR",
+      "close": 1972.9,
+      "pct_chg": 11.26
+    },
+    {
+      "symbol": "EBIX",
+      "close": 15.64,
+      "pct_chg": 11.24
+    },
+    {
+      "symbol": "PERNIASPOP",
+      "close": 537.1,
+      "pct_chg": 11.03
+    },
+    {
+      "symbol": "REGAAL",
+      "close": 105.04,
+      "pct_chg": 10.58
+    },
+    {
+      "symbol": "INA",
+      "close": 77.57,
+      "pct_chg": 10.56
+    },
+    {
+      "symbol": "BI",
+      "close": 109.41,
+      "pct_chg": 10.25
+    },
+    {
+      "symbol": "GLOBAL",
+      "close": 153.88,
+      "pct_chg": 10.24
+    },
+    {
+      "symbol": "EASTSILK",
+      "close": 116.06,
+      "pct_chg": 10.24
+    },
+    {
+      "symbol": "EMUDHRA",
+      "close": 487.95,
+      "pct_chg": 10.23
+    },
+    {
+      "symbol": "TIKONA",
+      "close": 42.49,
+      "pct_chg": 10.22
+    },
+    {
+      "symbol": "ADROITINFO",
+      "close": 19.46,
+      "pct_chg": 10.19
+    },
+    {
+      "symbol": "SASKEN",
+      "close": 2107.6,
+      "pct_chg": 10.18
+    },
+    {
+      "symbol": "LCCINFOTEC",
+      "close": 4.01,
+      "pct_chg": 10.16
+    },
+    {
+      "symbol": "IVALUE",
+      "close": 264.01,
+      "pct_chg": 10.16
+    },
+    {
+      "symbol": "JHS",
+      "close": 8.15,
+      "pct_chg": 10.14
+    },
+    {
+      "symbol": "NEUEON",
+      "close": 12.74,
+      "pct_chg": 10.11
+    },
+    {
+      "symbol": "SADBHIN",
+      "close": 2.94,
+      "pct_chg": 10.11
+    },
+    {
+      "symbol": "INDOBORAX",
+      "close": 416.0,
+      "pct_chg": 10.01
+    },
+    {
+      "symbol": "VAISHALI",
+      "close": 8.03,
+      "pct_chg": 10.0
+    },
+    {
+      "symbol": "ARROWGREEN",
+      "close": 699.5,
+      "pct_chg": 10.0
+    },
+    {
+      "symbol": "AGIIL",
+      "close": 353.95,
+      "pct_chg": 9.75
+    },
+    {
+      "symbol": "RELINFRA",
+      "close": 68.28,
+      "pct_chg": 9.7
+    },
+    {
+      "symbol": "AARTIDRUGS",
+      "close": 541.8,
+      "pct_chg": 9.54
+    },
+    {
+      "symbol": "MANAKCOAT",
+      "close": 172.02,
+      "pct_chg": 9.47
+    },
+    {
+      "symbol": "AWHCL",
+      "close": 329.9,
+      "pct_chg": 9.42
+    },
+    {
+      "symbol": "MANAKSTEEL",
+      "close": 152.51,
+      "pct_chg": 9.29
+    },
+    {
+      "symbol": "INTELLECT",
+      "close": 579.4,
+      "pct_chg": 9.23
+    },
+    {
+      "symbol": "ELITECON",
+      "close": 3.47,
+      "pct_chg": 9.12
+    },
+    {
+      "symbol": "DATAPATTNS",
+      "close": 4812.0,
+      "pct_chg": 9.12
+    },
+    {
+      "symbol": "BHARATFORG",
+      "close": 1967.2,
+      "pct_chg": 9.05
+    },
+    {
+      "symbol": "COCKERILL",
+      "close": 8040.0,
+      "pct_chg": 9.02
+    },
+    {
+      "symbol": "SICALLOG",
+      "close": 79.53,
+      "pct_chg": 8.89
+    },
+    {
+      "symbol": "GFLLIMITED",
+      "close": 69.37,
+      "pct_chg": 8.88
+    },
+    {
+      "symbol": "BGRENERGY",
+      "close": 344.25,
+      "pct_chg": 8.87
+    },
+    {
+      "symbol": "MPSLTD",
+      "close": 2152.3,
+      "pct_chg": 8.85
+    },
+    {
+      "symbol": "PANORAMA",
+      "close": 59.85,
+      "pct_chg": 8.84
+    },
+    {
+      "symbol": "TRIGYN",
+      "close": 62.43,
+      "pct_chg": 8.84
+    },
+    {
+      "symbol": "SUNSHINE",
+      "close": 601.45,
+      "pct_chg": 8.76
+    },
+    {
+      "symbol": "RANASUG",
+      "close": 14.43,
+      "pct_chg": 8.74
+    },
+    {
+      "symbol": "SILVERTUC",
+      "close": 140.56,
+      "pct_chg": 8.74
+    },
+    {
+      "symbol": "ROLEXRINGS",
+      "close": 201.51,
+      "pct_chg": 8.68
+    },
+    {
+      "symbol": "KPITTECH",
+      "close": 555.75,
+      "pct_chg": 8.67
+    },
+    {
+      "symbol": "SEJALLTD",
+      "close": 945.8,
+      "pct_chg": 8.55
+    },
+    {
+      "symbol": "PCBL",
+      "close": 281.95,
+      "pct_chg": 8.55
+    },
+    {
+      "symbol": "SOMICONVEY",
+      "close": 78.66,
+      "pct_chg": 8.44
+    },
+    {
+      "symbol": "NGLFINE",
+      "close": 2912.5,
+      "pct_chg": 8.42
+    },
+    {
+      "symbol": "YATRA",
+      "close": 90.72,
+      "pct_chg": 8.41
+    },
+    {
+      "symbol": "NRBBEARING",
+      "close": 518.3,
+      "pct_chg": 8.39
+    },
+    {
+      "symbol": "COHANCE",
+      "close": 557.75,
+      "pct_chg": 8.17
+    },
+    {
+      "symbol": "KOTYARK",
+      "close": 38.58,
+      "pct_chg": 8.1
+    },
+    {
+      "symbol": "RAYMOND",
+      "close": 1403.7,
+      "pct_chg": 8.1
+    },
+    {
+      "symbol": "HCLTECH",
+      "close": 1555.0,
+      "pct_chg": 8.08
+    },
+    {
+      "symbol": "RRKABEL",
+      "close": 1793.5,
+      "pct_chg": 8.07
+    },
+    {
+      "symbol": "MENONBE",
+      "close": 365.55,
+      "pct_chg": 8.02
+    },
+    {
+      "symbol": "AMDIND",
+      "close": 52.26,
+      "pct_chg": 7.98
+    },
+    {
+      "symbol": "MIRZAINT",
+      "close": 28.21,
+      "pct_chg": 7.96
+    },
+    {
+      "symbol": "SWANCORP",
+      "close": 258.67,
+      "pct_chg": 7.91
+    },
+    {
+      "symbol": "TI",
+      "close": 592.25,
+      "pct_chg": 7.9
+    },
+    {
+      "symbol": "CPPLUS",
+      "close": 4524.6,
+      "pct_chg": 7.88
+    },
+    {
+      "symbol": "TPLPLASTEH",
+      "close": 88.13,
+      "pct_chg": 7.73
+    },
+    {
+      "symbol": "SAILIFE",
+      "close": 2007.7,
+      "pct_chg": 7.66
     }
   ],
   "down_4pct": [
     {
-      "symbol": "MUKESHB",
-      "close": 119.7,
-      "pct_chg": -10.0
-    },
-    {
-      "symbol": "ONIDA",
-      "close": 21.28,
-      "pct_chg": -9.98
-    },
-    {
-      "symbol": "HALEOSLABS",
-      "close": 2190.8,
-      "pct_chg": -9.19
-    },
-    {
-      "symbol": "MANAKCOAT",
-      "close": 157.14,
-      "pct_chg": -7.75
-    },
-    {
-      "symbol": "KANCOTEA",
-      "close": 57.25,
-      "pct_chg": -7.63
-    },
-    {
-      "symbol": "HIMATSEIDE",
-      "close": 59.95,
-      "pct_chg": -7.04
-    },
-    {
-      "symbol": "POLYSPIN",
-      "close": 30.69,
-      "pct_chg": -6.94
-    },
-    {
-      "symbol": "EMKAY",
-      "close": 236.6,
-      "pct_chg": -6.81
+      "symbol": "BONLON-RE",
+      "close": 0.59,
+      "pct_chg": -25.32
     },
     {
       "symbol": "INTENTECH",
-      "close": 50.01,
-      "pct_chg": -6.78
-    },
-    {
-      "symbol": "TPLPLASTEH",
-      "close": 81.81,
-      "pct_chg": -6.61
-    },
-    {
-      "symbol": "KAYNES",
-      "close": 2747.0,
-      "pct_chg": -6.56
-    },
-    {
-      "symbol": "PRITI",
-      "close": 27.1,
-      "pct_chg": -6.55
-    },
-    {
-      "symbol": "PANCHMAHQ",
-      "close": 250.95,
-      "pct_chg": -6.26
-    },
-    {
-      "symbol": "VAIBHAVGBL",
-      "close": 149.97,
-      "pct_chg": -5.87
-    },
-    {
-      "symbol": "MINALIND",
-      "close": 3.09,
-      "pct_chg": -5.79
-    },
-    {
-      "symbol": "CUB",
-      "close": 212.5,
-      "pct_chg": -5.72
-    },
-    {
-      "symbol": "ENNATURE",
-      "close": 191.04,
-      "pct_chg": -5.69
-    },
-    {
-      "symbol": "RADAAN",
-      "close": 2.41,
-      "pct_chg": -5.49
-    },
-    {
-      "symbol": "EXICOM",
-      "close": 133.6,
-      "pct_chg": -5.09
-    },
-    {
-      "symbol": "CYIENTDLM",
-      "close": 834.55,
-      "pct_chg": -5.08
-    },
-    {
-      "symbol": "MASKINVEST",
-      "close": 133.71,
-      "pct_chg": -5.02
-    },
-    {
-      "symbol": "SAPPL",
-      "close": 322.5,
-      "pct_chg": -5.01
-    },
-    {
-      "symbol": "SAYAJIIND",
-      "close": 98.69,
-      "pct_chg": -5.01
-    },
-    {
-      "symbol": "SONAL",
-      "close": 85.34,
-      "pct_chg": -5.0
-    },
-    {
-      "symbol": "MOREPENLAB",
-      "close": 89.14,
-      "pct_chg": -5.0
-    },
-    {
-      "symbol": "SCANSTL",
-      "close": 41.05,
-      "pct_chg": -5.0
-    },
-    {
-      "symbol": "STLTECH",
-      "close": 636.15,
-      "pct_chg": -5.0
-    },
-    {
-      "symbol": "AFFORDABLE",
-      "close": 221.23,
-      "pct_chg": -5.0
-    },
-    {
-      "symbol": "MILKYMIST",
-      "close": 346.7,
-      "pct_chg": -4.99
-    },
-    {
-      "symbol": "PASHUPATI",
-      "close": 28.19,
-      "pct_chg": -4.99
-    },
-    {
-      "symbol": "DBSTOCKBRO",
-      "close": 33.37,
-      "pct_chg": -4.98
-    },
-    {
-      "symbol": "ABAN",
-      "close": 15.15,
-      "pct_chg": -4.96
-    },
-    {
-      "symbol": "XTRANET",
-      "close": 256.5,
-      "pct_chg": -4.95
-    },
-    {
-      "symbol": "EUROTEXIND",
-      "close": 10.94,
-      "pct_chg": -4.87
-    },
-    {
-      "symbol": "SUNLOC",
-      "close": 66.61,
-      "pct_chg": -4.84
-    },
-    {
-      "symbol": "MELSTAR",
-      "close": 410.95,
-      "pct_chg": -4.83
-    },
-    {
-      "symbol": "MTEDUCARE",
-      "close": 1.38,
-      "pct_chg": -4.83
-    },
-    {
-      "symbol": "SPELS",
-      "close": 80.9,
-      "pct_chg": -4.8
-    },
-    {
-      "symbol": "SIEL",
-      "close": 26.42,
-      "pct_chg": -4.79
-    },
-    {
-      "symbol": "ELITECON",
-      "close": 3.18,
-      "pct_chg": -4.79
-    },
-    {
-      "symbol": "KSHITIJPOL",
-      "close": 3.98,
-      "pct_chg": -4.78
-    },
-    {
-      "symbol": "RRECL",
-      "close": 106.53,
-      "pct_chg": -4.74
-    },
-    {
-      "symbol": "GMMPFAUDLR",
-      "close": 1439.4,
-      "pct_chg": -4.72
-    },
-    {
-      "symbol": "TVVISION",
-      "close": 1.83,
-      "pct_chg": -4.69
-    },
-    {
-      "symbol": "MARALOVER",
-      "close": 53.37,
-      "pct_chg": -4.68
-    },
-    {
-      "symbol": "KDDL",
-      "close": 4606.9,
-      "pct_chg": -4.62
-    },
-    {
-      "symbol": "GLOBALE",
-      "close": 10.32,
-      "pct_chg": -4.62
-    },
-    {
-      "symbol": "HUBTOWN",
-      "close": 231.72,
-      "pct_chg": -4.62
+      "close": 43.17,
+      "pct_chg": -13.68
     },
     {
       "symbol": "TECILCHEM",
-      "close": 8.29,
-      "pct_chg": -4.6
+      "close": 7.19,
+      "pct_chg": -13.27
     },
     {
-      "symbol": "KECL",
-      "close": 119.73,
-      "pct_chg": -4.58
+      "symbol": "KITEX",
+      "close": 164.21,
+      "pct_chg": -11.29
     },
     {
-      "symbol": "MODISONLTD",
-      "close": 319.15,
-      "pct_chg": -4.55
+      "symbol": "OCCLLTD",
+      "close": 129.81,
+      "pct_chg": -10.78
     },
     {
-      "symbol": "PIONRINV",
-      "close": 57.34,
-      "pct_chg": -4.53
+      "symbol": "GKSL",
+      "close": 129.52,
+      "pct_chg": -10.18
     },
     {
-      "symbol": "HLVLTD",
-      "close": 5.91,
-      "pct_chg": -4.52
+      "symbol": "PTCIL",
+      "close": 24815.0,
+      "pct_chg": -10.17
     },
     {
-      "symbol": "NATIONSTD",
-      "close": 120.94,
-      "pct_chg": -4.51
+      "symbol": "SHILGRAVQ",
+      "close": 126.73,
+      "pct_chg": -10.12
+    },
+    {
+      "symbol": "PASHUPATI",
+      "close": 25.46,
+      "pct_chg": -9.68
+    },
+    {
+      "symbol": "AQYLON",
+      "close": 12.35,
+      "pct_chg": -9.66
+    },
+    {
+      "symbol": "NDLVENTURE",
+      "close": 120.96,
+      "pct_chg": -9.51
+    },
+    {
+      "symbol": "RUSHIL",
+      "close": 19.92,
+      "pct_chg": -9.45
+    },
+    {
+      "symbol": "KSHITIJPOL",
+      "close": 3.61,
+      "pct_chg": -9.3
+    },
+    {
+      "symbol": "TAKE",
+      "close": 12.81,
+      "pct_chg": -9.15
+    },
+    {
+      "symbol": "SRIKPRIND",
+      "close": 23.6,
+      "pct_chg": -9.06
+    },
+    {
+      "symbol": "NIRAJISPAT",
+      "close": 240.15,
+      "pct_chg": -9.03
+    },
+    {
+      "symbol": "TTL",
+      "close": 6.67,
+      "pct_chg": -8.63
+    },
+    {
+      "symbol": "BILVYAPAR",
+      "close": 4.05,
+      "pct_chg": -8.37
+    },
+    {
+      "symbol": "PRADPME",
+      "close": 576.0,
+      "pct_chg": -8.24
+    },
+    {
+      "symbol": "LOKESHMACH",
+      "close": 346.85,
+      "pct_chg": -8.08
+    },
+    {
+      "symbol": "SEPC",
+      "close": 4.23,
+      "pct_chg": -8.04
     },
     {
       "symbol": "CRESTO",
-      "close": 20.75,
-      "pct_chg": -4.51
+      "close": 19.09,
+      "pct_chg": -8.0
     },
     {
-      "symbol": "LYKALABS",
-      "close": 75.13,
-      "pct_chg": -4.49
+      "symbol": "JKSHAH",
+      "close": 174.48,
+      "pct_chg": -7.97
+    },
+    {
+      "symbol": "OLAELEC",
+      "close": 31.4,
+      "pct_chg": -7.94
+    },
+    {
+      "symbol": "BUILDPRO",
+      "close": 149.18,
+      "pct_chg": -7.92
+    },
+    {
+      "symbol": "SUKHJITS",
+      "close": 173.85,
+      "pct_chg": -7.8
+    },
+    {
+      "symbol": "MOMSBELIEF",
+      "close": 293.0,
+      "pct_chg": -7.75
+    },
+    {
+      "symbol": "MILKYMIST",
+      "close": 319.95,
+      "pct_chg": -7.72
+    },
+    {
+      "symbol": "KANORICHEM",
+      "close": 147.46,
+      "pct_chg": -7.72
+    },
+    {
+      "symbol": "A2ZINFRA",
+      "close": 14.11,
+      "pct_chg": -7.6
+    },
+    {
+      "symbol": "MELSTAR",
+      "close": 380.0,
+      "pct_chg": -7.53
+    },
+    {
+      "symbol": "ACEINTEG",
+      "close": 15.22,
+      "pct_chg": -7.48
+    },
+    {
+      "symbol": "VALIANTLAB",
+      "close": 80.61,
+      "pct_chg": -7.46
+    },
+    {
+      "symbol": "STLTECH",
+      "close": 588.9,
+      "pct_chg": -7.43
+    },
+    {
+      "symbol": "BCONCEPTS",
+      "close": 113.2,
+      "pct_chg": -7.43
+    },
+    {
+      "symbol": "MPDL",
+      "close": 25.87,
+      "pct_chg": -7.21
+    },
+    {
+      "symbol": "FLEXITUFF",
+      "close": 3.1,
+      "pct_chg": -7.19
+    },
+    {
+      "symbol": "UTLSOLAR",
+      "close": 303.25,
+      "pct_chg": -7.09
+    },
+    {
+      "symbol": "BALKRISHNA",
+      "close": 20.89,
+      "pct_chg": -6.99
+    },
+    {
+      "symbol": "GOYALALUM",
+      "close": 8.36,
+      "pct_chg": -6.9
+    },
+    {
+      "symbol": "UEL",
+      "close": 153.08,
+      "pct_chg": -6.82
+    },
+    {
+      "symbol": "RSL",
+      "close": 155.55,
+      "pct_chg": -6.82
+    },
+    {
+      "symbol": "NILKAMAL",
+      "close": 1870.5,
+      "pct_chg": -6.63
+    },
+    {
+      "symbol": "GRWRHITECH",
+      "close": 7010.0,
+      "pct_chg": -6.59
+    },
+    {
+      "symbol": "DIVGIITTS",
+      "close": 722.5,
+      "pct_chg": -6.54
+    },
+    {
+      "symbol": "ABAN",
+      "close": 14.16,
+      "pct_chg": -6.53
+    },
+    {
+      "symbol": "STEAMHOUSE",
+      "close": 161.93,
+      "pct_chg": -6.43
+    },
+    {
+      "symbol": "HMAAGRO",
+      "close": 40.88,
+      "pct_chg": -6.39
+    },
+    {
+      "symbol": "NKIND",
+      "close": 56.16,
+      "pct_chg": -6.32
+    },
+    {
+      "symbol": "VERANDA",
+      "close": 19.22,
+      "pct_chg": -6.24
+    },
+    {
+      "symbol": "SIMPLEXINF",
+      "close": 282.8,
+      "pct_chg": -6.12
+    },
+    {
+      "symbol": "SPORTKING",
+      "close": 243.55,
+      "pct_chg": -6.0
+    },
+    {
+      "symbol": "DHUNINV",
+      "close": 953.15,
+      "pct_chg": -5.99
+    },
+    {
+      "symbol": "MMWL",
+      "close": 16.32,
+      "pct_chg": -5.94
+    },
+    {
+      "symbol": "APOLLOPIPE",
+      "close": 461.65,
+      "pct_chg": -5.87
+    },
+    {
+      "symbol": "PICCADIL",
+      "close": 470.1,
+      "pct_chg": -5.78
+    },
+    {
+      "symbol": "HLVLTD",
+      "close": 5.57,
+      "pct_chg": -5.75
+    },
+    {
+      "symbol": "MOREPENLAB",
+      "close": 84.02,
+      "pct_chg": -5.74
     },
     {
       "symbol": "NARMADA",
-      "close": 12.97,
-      "pct_chg": -4.42
+      "close": 12.23,
+      "pct_chg": -5.71
     },
     {
-      "symbol": "SILVER360",
-      "close": 146.98,
-      "pct_chg": -4.42
+      "symbol": "VERTOZ",
+      "close": 36.6,
+      "pct_chg": -5.69
     },
     {
-      "symbol": "SILVER1",
-      "close": 14.51,
-      "pct_chg": -4.41
+      "symbol": "PRIMESECU",
+      "close": 300.05,
+      "pct_chg": -5.59
     },
     {
-      "symbol": "MITCON",
-      "close": 77.33,
-      "pct_chg": -4.4
+      "symbol": "SECURKLOUD",
+      "close": 9.75,
+      "pct_chg": -5.52
     },
     {
-      "symbol": "LICNETFSEN",
-      "close": 962.71,
-      "pct_chg": -4.4
+      "symbol": "INDIQUBE",
+      "close": 175.62,
+      "pct_chg": -5.49
     },
     {
-      "symbol": "SEAMECLTD",
-      "close": 1382.1,
-      "pct_chg": -4.39
+      "symbol": "BURNPUR",
+      "close": 10.03,
+      "pct_chg": -5.47
     },
     {
-      "symbol": "SHIPROCKET",
-      "close": 118.87,
-      "pct_chg": -4.37
+      "symbol": "VNL",
+      "close": 112.43,
+      "pct_chg": -5.43
     },
     {
-      "symbol": "SILVER001",
-      "close": 15.17,
-      "pct_chg": -4.35
+      "symbol": "TRITURBINE",
+      "close": 453.95,
+      "pct_chg": -5.35
     },
     {
-      "symbol": "SINCLAIR",
-      "close": 76.56,
-      "pct_chg": -4.31
+      "symbol": "AMBALALSA",
+      "close": 40.45,
+      "pct_chg": -5.31
     },
     {
-      "symbol": "MOLDTECH",
-      "close": 84.85,
-      "pct_chg": -4.3
+      "symbol": "CRAVATEX",
+      "close": 323.55,
+      "pct_chg": -5.26
     },
     {
-      "symbol": "TECHNVISN",
-      "close": 3620.9,
-      "pct_chg": -4.29
+      "symbol": "IBULLSLTD",
+      "close": 28.11,
+      "pct_chg": -5.26
     },
     {
-      "symbol": "INDORAMA",
-      "close": 76.05,
-      "pct_chg": -4.29
+      "symbol": "RAMBHAJO",
+      "close": 293.55,
+      "pct_chg": -5.25
     },
     {
-      "symbol": "SILVERADD",
-      "close": 14.34,
-      "pct_chg": -4.27
+      "symbol": "BBTCL",
+      "close": 201.85,
+      "pct_chg": -5.23
     },
     {
-      "symbol": "VITAL",
-      "close": 50.02,
-      "pct_chg": -4.27
+      "symbol": "PACIFICI",
+      "close": 128.0,
+      "pct_chg": -5.19
     },
     {
-      "symbol": "SILVERBND",
-      "close": 151.97,
-      "pct_chg": -4.26
+      "symbol": "ARTNIRMAN",
+      "close": 37.93,
+      "pct_chg": -5.15
     },
     {
-      "symbol": "MPSLTD",
-      "close": 1977.3,
-      "pct_chg": -4.24
+      "symbol": "SALASAR",
+      "close": 4.97,
+      "pct_chg": -5.15
     },
     {
-      "symbol": "SILVERBETA",
-      "close": 144.65,
-      "pct_chg": -4.24
+      "symbol": "COMPEAU",
+      "close": 351.05,
+      "pct_chg": -5.12
     },
     {
-      "symbol": "SILVERBEES",
-      "close": 143.04,
-      "pct_chg": -4.23
+      "symbol": "ADANIPOWER",
+      "close": 186.94,
+      "pct_chg": -5.11
     },
     {
-      "symbol": "SBISILVER",
-      "close": 147.18,
-      "pct_chg": -4.21
+      "symbol": "INTERARCH",
+      "close": 298.25,
+      "pct_chg": -5.09
     },
     {
-      "symbol": "SILVERAG",
-      "close": 146.4,
-      "pct_chg": -4.21
+      "symbol": "VELJAN",
+      "close": 1883.6,
+      "pct_chg": -5.08
     },
     {
-      "symbol": "TATSILV",
-      "close": 14.62,
-      "pct_chg": -4.19
+      "symbol": "DIGIDRIVE",
+      "close": 16.55,
+      "pct_chg": -4.94
     },
     {
-      "symbol": "PALASHSECU",
-      "close": 78.52,
-      "pct_chg": -4.19
+      "symbol": "BALAJEE",
+      "close": 20.91,
+      "pct_chg": -4.91
     },
     {
-      "symbol": "HDFCSILVER",
-      "close": 143.4,
-      "pct_chg": -4.18
+      "symbol": "SHEKHAWATI",
+      "close": 19.0,
+      "pct_chg": -4.9
     },
     {
-      "symbol": "SILVERCASE",
-      "close": 15.12,
-      "pct_chg": -4.18
+      "symbol": "MERCURYEV",
+      "close": 34.09,
+      "pct_chg": -4.88
     },
     {
-      "symbol": "EBIX",
-      "close": 14.06,
-      "pct_chg": -4.16
+      "symbol": "MOL",
+      "close": 52.91,
+      "pct_chg": -4.87
     },
     {
-      "symbol": "MENONBE",
-      "close": 338.4,
-      "pct_chg": -4.15
+      "symbol": "RENUKA",
+      "close": 19.76,
+      "pct_chg": -4.86
     },
     {
-      "symbol": "SILVER",
-      "close": 149.71,
-      "pct_chg": -4.15
+      "symbol": "3IINFOLTD",
+      "close": 16.89,
+      "pct_chg": -4.85
     },
     {
-      "symbol": "ESILVER",
-      "close": 150.67,
-      "pct_chg": -4.13
+      "symbol": "VGCL",
+      "close": 58.72,
+      "pct_chg": -4.83
     },
     {
-      "symbol": "GROWWSLVR",
-      "close": 14.72,
-      "pct_chg": -4.1
+      "symbol": "APTECHT",
+      "close": 77.05,
+      "pct_chg": -4.81
     },
     {
-      "symbol": "SILVERAXIS",
-      "close": 149.59,
-      "pct_chg": -4.07
+      "symbol": "DOLPHIN",
+      "close": 614.05,
+      "pct_chg": -4.81
     },
     {
-      "symbol": "SILVERIETF",
-      "close": 149.37,
-      "pct_chg": -4.06
+      "symbol": "RAMCOSYS",
+      "close": 573.9,
+      "pct_chg": -4.81
     },
     {
-      "symbol": "MCCHRLS-B",
-      "close": 570.85,
-      "pct_chg": -4.06
+      "symbol": "IGIL",
+      "close": 476.25,
+      "pct_chg": -4.78
     },
     {
-      "symbol": "WSI",
-      "close": 64.66,
-      "pct_chg": -4.05
+      "symbol": "RMC",
+      "close": 184.74,
+      "pct_chg": -4.77
     },
     {
-      "symbol": "JNKINDIA",
-      "close": 341.0,
-      "pct_chg": -4.04
+      "symbol": "CUBEXTUB",
+      "close": 220.12,
+      "pct_chg": -4.75
     },
     {
-      "symbol": "MOSILVER",
-      "close": 148.86,
-      "pct_chg": -4.02
+      "symbol": "FCL",
+      "close": 44.89,
+      "pct_chg": -4.67
     },
     {
-      "symbol": "KHANDSE",
-      "close": 15.76,
-      "pct_chg": -4.02
+      "symbol": "WIPL",
+      "close": 162.0,
+      "pct_chg": -4.65
+    },
+    {
+      "symbol": "AFIL",
+      "close": 8.43,
+      "pct_chg": -4.64
+    },
+    {
+      "symbol": "MONARCH",
+      "close": 317.5,
+      "pct_chg": -4.64
+    },
+    {
+      "symbol": "ABMKNO",
+      "close": 140.87,
+      "pct_chg": -4.61
+    },
+    {
+      "symbol": "RUNWALENTR",
+      "close": 252.93,
+      "pct_chg": -4.61
+    },
+    {
+      "symbol": "SAB",
+      "close": 193.68,
+      "pct_chg": -4.59
+    },
+    {
+      "symbol": "J&KBANK",
+      "close": 141.9,
+      "pct_chg": -4.56
     }
   ]
 }
