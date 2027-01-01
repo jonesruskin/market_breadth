@@ -1936,5 +1936,24 @@
     "up_25pct_month_count": 50,
     "down_25pct_month_count": 91,
     "up_down_volume_ratio": 2.31
+  },
+  {
+    "date": "2027-01-01",
+    "total_symbols": 2993,
+    "advances": 1888,
+    "declines": 1071,
+    "unchanged": 33,
+    "ad_ratio": 1.763,
+    "pct_above_50dma": 0.03,
+    "pct_above_150dma": 0.04,
+    "pct_above_200dma": 0.04,
+    "new_highs_count": 63,
+    "new_lows_count": 105,
+    "up_4pct_count": 234,
+    "down_4pct_count": 88,
+    "net_4pct": 146,
+    "up_25pct_month_count": 64,
+    "down_25pct_month_count": 77,
+    "up_down_volume_ratio": 2.361
   }
 ]
